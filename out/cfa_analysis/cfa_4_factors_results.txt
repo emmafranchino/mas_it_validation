@@ -1,0 +1,124 @@
+lavaan 0.6-19 ended normally after 48 iterations
+
+  Estimator                                         ML
+  Optimization method                           NLMINB
+  Number of model parameters                        52
+
+  Number of observations                           324
+
+Model Test User Model:
+                                                      
+  Test statistic                               666.930
+  Degrees of freedom                               224
+  P-value (Chi-square)                           0.000
+
+Model Test Baseline Model:
+
+  Test statistic                              3804.970
+  Degrees of freedom                               253
+  P-value                                        0.000
+
+User Model versus Baseline Model:
+
+  Comparative Fit Index (CFI)                    0.875
+  Tucker-Lewis Index (TLI)                       0.859
+
+Loglikelihood and Information Criteria:
+
+  Loglikelihood user model (H0)              -8645.299
+  Loglikelihood unrestricted model (H1)      -8311.834
+                                                      
+  Akaike (AIC)                               17394.598
+  Bayesian (BIC)                             17591.197
+  Sample-size adjusted Bayesian (SABIC)      17426.258
+
+Root Mean Square Error of Approximation:
+
+  RMSEA                                          0.078
+  90 Percent confidence interval - lower         0.071
+  90 Percent confidence interval - upper         0.085
+  P-value H_0: RMSEA <= 0.050                    0.000
+  P-value H_0: RMSEA >= 0.080                    0.332
+
+Standardized Root Mean Square Residual:
+
+  SRMR                                           0.063
+
+Parameter Estimates:
+
+  Standard errors                             Standard
+  Information                                 Expected
+  Information saturated (h1) model          Structured
+
+Latent Variables:
+                   Estimate  Std.Err  z-value  P(>|z|)
+  factor_1 =~                                         
+    q1                1.000                           
+    q4                0.966    0.083   11.642    0.000
+    q5                0.657    0.055   12.044    0.000
+    q7                0.578    0.055   10.529    0.000
+    q8                0.875    0.075   11.605    0.000
+    q11               0.712    0.060   11.909    0.000
+    q12               0.575    0.057   10.059    0.000
+    q13               0.577    0.072    8.001    0.000
+    q14               0.475    0.060    7.908    0.000
+  factor_2 =~                                         
+    q2                1.000                           
+    q3                0.811    0.068   11.932    0.000
+    q6                0.969    0.073   13.208    0.000
+    q9                1.058    0.077   13.690    0.000
+  factor_3 =~                                         
+    q10               1.000                           
+    q15               0.850    0.067   12.682    0.000
+    q16               0.811    0.068   11.889    0.000
+    q17               0.758    0.060   12.583    0.000
+  factor_4 =~                                         
+    q18               1.000                           
+    q19               1.502    0.133   11.292    0.000
+    q20               1.772    0.163   10.884    0.000
+    q21               1.343    0.126   10.623    0.000
+    q22               1.615    0.152   10.615    0.000
+    q23               1.550    0.138   11.198    0.000
+
+Covariances:
+                   Estimate  Std.Err  z-value  P(>|z|)
+  factor_1 ~~                                         
+    factor_2          0.489    0.067    7.251    0.000
+    factor_3          0.646    0.077    8.426    0.000
+    factor_4          0.212    0.032    6.699    0.000
+  factor_2 ~~                                         
+    factor_3          0.364    0.059    6.218    0.000
+    factor_4          0.168    0.028    5.954    0.000
+  factor_3 ~~                                         
+    factor_4          0.175    0.028    6.222    0.000
+
+Variances:
+                   Estimate  Std.Err  z-value  P(>|z|)
+   .q1                0.733    0.066   11.112    0.000
+   .q4                0.886    0.077   11.484    0.000
+   .q5                0.360    0.032   11.311    0.000
+   .q7                0.447    0.038   11.847    0.000
+   .q8                0.735    0.064   11.498    0.000
+   .q11               0.442    0.039   11.372    0.000
+   .q12               0.510    0.043   11.963    0.000
+   .q13               0.960    0.078   12.322    0.000
+   .q14               0.670    0.054   12.333    0.000
+   .q2                0.580    0.059    9.870    0.000
+   .q3                0.538    0.050   10.724    0.000
+   .q6                0.492    0.051    9.554    0.000
+   .q9                0.472    0.054    8.789    0.000
+   .q10               0.598    0.058   10.380    0.000
+   .q15               0.388    0.038   10.109    0.000
+   .q16               0.469    0.044   10.768    0.000
+   .q17               0.321    0.031   10.207    0.000
+   .q18               0.247    0.021   11.706    0.000
+   .q19               0.210    0.021    9.984    0.000
+   .q20               0.380    0.036   10.621    0.000
+   .q21               0.253    0.023   10.915    0.000
+   .q22               0.367    0.034   10.923    0.000
+   .q23               0.239    0.023   10.158    0.000
+    factor_1          0.807    0.111    7.257    0.000
+    factor_2          0.772    0.103    7.504    0.000
+    factor_3          0.703    0.097    7.267    0.000
+    factor_4          0.156    0.026    5.923    0.000
+

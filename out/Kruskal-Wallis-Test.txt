@@ -1,0 +1,38 @@
+
+Kruskal-Wallis-Test
+Test between different students year by MAS factors:
+Evaluation 
+ statistic: 0.08272680937945286, p-value: 0.9594803869119053
+Social 
+ statistic: 2.139554222570718, p-value: 0.3430849786671231
+Passive Observation 
+ statistic: 4.298373175742248, p-value: 0.11657894594595011
+
+Test between different MAS factors by students years:
+First year 
+ statistic: 52.41594081793154, p-value: 4.149760853679448e-12
+Second year 
+ statistic: 90.81275948316545, p-value: 1.90660108146357e-20
+Third year 
+ statistic: 71.76660926678113, p-value: 2.606626494658862e-16
+
+
+Dunn-Bonferroni-Test
+Dunn-Bonferroni-Tests First year 
+         1          2           3
+1  1.000000e+00  0.000002  5.162238e-12
+2  2.416656e-06  1.000000  1.016627e-01
+3  5.162238e-12  0.101663  1.000000e+00
+
+Dunn-Bonferroni-Tests Second year 
+        1            2               3
+1  1.000000e+00  5.227200e-08  8.172165e-21
+2  5.227200e-08  1.000000e+00  3.736301e-04
+3  8.172165e-21  3.736301e-04  1.000000e+00
+
+Dunn-Bonferroni-Tests Third year 
+        1             2              3
+1  1.000000e+00  9.569398e-10  2.292656e-15
+2  9.569398e-10  1.000000e+00  2.299144e-01
+3  2.292656e-15  2.299144e-01  1.000000e+00
+}

@@ -1,0 +1,118 @@
+lavaan 0.6-19 ended normally after 45 iterations
+
+  Estimator                                         ML
+  Optimization method                           NLMINB
+  Number of model parameters                        49
+
+  Number of observations                           162
+
+Model Test User Model:
+                                                      
+  Test statistic                               657.132
+  Degrees of freedom                               227
+  P-value (Chi-square)                           0.000
+
+Model Test Baseline Model:
+
+  Test statistic                              1975.235
+  Degrees of freedom                               253
+  P-value                                        0.000
+
+User Model versus Baseline Model:
+
+  Comparative Fit Index (CFI)                    0.750
+  Tucker-Lewis Index (TLI)                       0.722
+
+Loglikelihood and Information Criteria:
+
+  Loglikelihood user model (H0)              -4316.186
+  Loglikelihood unrestricted model (H1)      -3987.619
+                                                      
+  Akaike (AIC)                                8730.371
+  Bayesian (BIC)                              8881.663
+  Sample-size adjusted Bayesian (SABIC)       8726.540
+
+Root Mean Square Error of Approximation:
+
+  RMSEA                                          0.108
+  90 Percent confidence interval - lower         0.099
+  90 Percent confidence interval - upper         0.118
+  P-value H_0: RMSEA <= 0.050                    0.000
+  P-value H_0: RMSEA >= 0.080                    1.000
+
+Standardized Root Mean Square Residual:
+
+  SRMR                                           0.088
+
+Parameter Estimates:
+
+  Standard errors                             Standard
+  Information                                 Expected
+  Information saturated (h1) model          Structured
+
+Latent Variables:
+                   Estimate  Std.Err  z-value  P(>|z|)
+  factor_1 =~                                         
+    q1                1.000                           
+    q4                1.085    0.146    7.414    0.000
+    q5                0.625    0.087    7.207    0.000
+    q7                0.506    0.087    5.807    0.000
+    q8                0.969    0.125    7.768    0.000
+    q11               0.739    0.101    7.344    0.000
+    q12               0.570    0.099    5.778    0.000
+    q13               0.552    0.108    5.133    0.000
+    q14               0.444    0.099    4.494    0.000
+  factor_2 =~                                         
+    q2                1.000                           
+    q3                0.932    0.113    8.214    0.000
+    q6                0.963    0.119    8.110    0.000
+    q9                1.037    0.126    8.205    0.000
+    q10               0.818    0.119    6.884    0.000
+    q15               0.599    0.090    6.690    0.000
+    q16               0.474    0.086    5.534    0.000
+    q17               0.478    0.077    6.223    0.000
+  factor_4 =~                                         
+    q18               1.000                           
+    q19               1.451    0.192    7.550    0.000
+    q20               1.893    0.254    7.445    0.000
+    q21               1.319    0.191    6.920    0.000
+    q22               2.032    0.262    7.763    0.000
+    q23               1.530    0.206    7.446    0.000
+
+Covariances:
+                   Estimate  Std.Err  z-value  P(>|z|)
+  factor_1 ~~                                         
+    factor_2          0.545    0.100    5.437    0.000
+    factor_4          0.164    0.037    4.422    0.000
+  factor_2 ~~                                         
+    factor_4          0.186    0.040    4.662    0.000
+
+Variances:
+                   Estimate  Std.Err  z-value  P(>|z|)
+   .q1                0.806    0.102    7.910    0.000
+   .q4                0.921    0.117    7.878    0.000
+   .q5                0.344    0.043    8.003    0.000
+   .q7                0.468    0.055    8.523    0.000
+   .q8                0.593    0.078    7.608    0.000
+   .q11               0.445    0.056    7.922    0.000
+   .q12               0.604    0.071    8.530    0.000
+   .q13               0.789    0.091    8.663    0.000
+   .q14               0.716    0.082    8.760    0.000
+   .q2                0.759    0.097    7.835    0.000
+   .q3                0.584    0.076    7.684    0.000
+   .q6                0.660    0.085    7.758    0.000
+   .q9                0.727    0.095    7.691    0.000
+   .q10               0.878    0.105    8.330    0.000
+   .q15               0.517    0.062    8.389    0.000
+   .q16               0.556    0.064    8.646    0.000
+   .q17               0.408    0.048    8.509    0.000
+   .q18               0.231    0.028    8.394    0.000
+   .q19               0.175    0.024    7.292    0.000
+   .q20               0.332    0.044    7.469    0.000
+   .q21               0.253    0.032    8.033    0.000
+   .q22               0.267    0.039    6.804    0.000
+   .q23               0.216    0.029    7.467    0.000
+    factor_1          0.646    0.143    4.525    0.000
+    factor_2          0.709    0.147    4.805    0.000
+    factor_4          0.128    0.032    3.978    0.000
+

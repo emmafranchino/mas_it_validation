@@ -1,0 +1,63 @@
+Factor Analysis using method =  pa
+Call: fa(r = df_fit, nfactors = 4, rotate = "oblimin", fm = "pa")
+Standardized loadings (pattern matrix) based upon correlation matrix
+       PA1    PA2    PA3    PA4    h2    u2  com
+q1   0.382                0.319 0.574 0.426 2.80
+q2                 0.701        0.607 0.393 1.15
+q3                 0.613        0.449 0.551 1.29
+q4                 0.499  0.375 0.620 0.380 2.31
+q5   0.360                0.312 0.567 0.433 2.90
+q6                 0.748        0.595 0.405 1.09
+q7          0.312               0.489 0.511 3.01
+q8   0.548                      0.502 0.498 1.50
+q9                 0.779        0.614 0.386 1.01
+q10  0.771                      0.619 0.381 1.01
+q11  0.436                      0.516 0.484 1.98
+q12  0.388                0.465 0.528 0.472 2.08
+q13                       0.502 0.332 0.668 1.41
+q14                       0.535 0.466 0.534 1.64
+q15  0.721                      0.590 0.410 1.10
+q16  0.616                      0.538 0.462 1.16
+q17  0.875                      0.695 0.305 1.03
+q18         0.578               0.404 0.596 1.26
+q19         0.835               0.670 0.330 1.02
+q20         0.680               0.593 0.407 1.39
+q21         0.786               0.602 0.398 1.05
+q22         0.590               0.475 0.525 1.38
+q23         0.729               0.633 0.367 1.07
+
+                        PA1   PA2   PA3   PA4
+SS loadings           4.069 3.683 2.996 1.929
+Proportion Var        0.177 0.160 0.130 0.084
+Cumulative Var        0.177 0.337 0.467 0.551
+Proportion Explained  0.321 0.291 0.236 0.152
+Cumulative Proportion 0.321 0.612 0.848 1.000
+
+ With factor correlations of 
+      PA1   PA2   PA3   PA4
+PA1 1.000 0.447 0.444 0.462
+PA2 0.447 1.000 0.318 0.273
+PA3 0.444 0.318 1.000 0.175
+PA4 0.462 0.273 0.175 1.000
+
+Mean item complexity =  1.5
+Test of the hypothesis that 4 factors are sufficient.
+
+df null model =  253  with the objective function =  13.429 with Chi Square =  2047.912
+df of  the model are 167  and the objective function was  1.879 
+
+The root mean square of the residuals (RMSR) is  0.039 
+The df corrected root mean square of the residuals is  0.048 
+
+The harmonic n.obs is  162 with the empirical chi square  123.599  with prob <  0.995 
+The total n.obs was  162  with Likelihood Chi Square =  281.478  with prob <  7.24e-08 
+
+Tucker Lewis Index of factoring reliability =  0.9014
+RMSEA index =  0.0648  and the 90 % confidence intervals are  0.0518 0.0783
+BIC =  -568.151
+Fit based upon off diagonal values = 0.99
+Measures of factor score adequacy             
+                                                    PA1   PA2   PA3   PA4
+Correlation of (regression) scores with factors   0.949 0.945 0.930 0.871
+Multiple R square of scores with factors          0.900 0.893 0.865 0.758
+Minimum correlation of possible factor scores     0.800 0.786 0.731 0.516

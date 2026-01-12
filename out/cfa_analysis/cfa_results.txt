@@ -1,0 +1,118 @@
+lavaan 0.6-19 ended normally after 42 iterations
+
+  Estimator                                         ML
+  Optimization method                           NLMINB
+  Number of model parameters                        49
+
+  Number of observations                           324
+
+Model Test User Model:
+                                                      
+  Test statistic                               898.803
+  Degrees of freedom                               227
+  P-value (Chi-square)                           0.000
+
+Model Test Baseline Model:
+
+  Test statistic                              3804.970
+  Degrees of freedom                               253
+  P-value                                        0.000
+
+User Model versus Baseline Model:
+
+  Comparative Fit Index (CFI)                    0.811
+  Tucker-Lewis Index (TLI)                       0.789
+
+Loglikelihood and Information Criteria:
+
+  Loglikelihood user model (H0)              -8761.236
+  Loglikelihood unrestricted model (H1)      -8311.834
+                                                      
+  Akaike (AIC)                               17620.472
+  Bayesian (BIC)                             17805.728
+  Sample-size adjusted Bayesian (SABIC)      17650.305
+
+Root Mean Square Error of Approximation:
+
+  RMSEA                                          0.096
+  90 Percent confidence interval - lower         0.089
+  90 Percent confidence interval - upper         0.102
+  P-value H_0: RMSEA <= 0.050                    0.000
+  P-value H_0: RMSEA >= 0.080                    1.000
+
+Standardized Root Mean Square Residual:
+
+  SRMR                                           0.079
+
+Parameter Estimates:
+
+  Standard errors                             Standard
+  Information                                 Expected
+  Information saturated (h1) model          Structured
+
+Latent Variables:
+                           Estimate  Std.Err  z-value  P(>|z|)
+  q_evaluation =~                                             
+    q1                        1.000                           
+    q2                        0.907    0.078   11.687    0.000
+    q3                        0.706    0.068   10.364    0.000
+    q4                        1.036    0.086   12.114    0.000
+    q5                        0.622    0.056   11.086    0.000
+    q6                        0.758    0.073   10.316    0.000
+    q7                        0.489    0.056    8.684    0.000
+    q8                        0.882    0.078   11.364    0.000
+    q9                        0.848    0.077   11.012    0.000
+  q_social_anxiety =~                                         
+    q10                       1.000                           
+    q11                       0.766    0.069   11.106    0.000
+    q12                       0.633    0.066    9.645    0.000
+    q13                       0.623    0.082    7.600    0.000
+    q14                       0.541    0.068    7.916    0.000
+    q15                       0.858    0.071   12.052    0.000
+    q16                       0.827    0.072   11.434    0.000
+    q17                       0.763    0.064   11.922    0.000
+  q_passive_observation =~                                    
+    q18                       1.000                           
+    q19                       1.504    0.133   11.305    0.000
+    q20                       1.773    0.163   10.891    0.000
+    q21                       1.344    0.126   10.629    0.000
+    q22                       1.612    0.152   10.604    0.000
+    q23                       1.547    0.138   11.185    0.000
+
+Covariances:
+                      Estimate  Std.Err  z-value  P(>|z|)
+  q_evaluation ~~                                        
+    q_social_anxty       0.567    0.071    8.005    0.000
+    q_passv_bsrvtn       0.205    0.031    6.611    0.000
+  q_social_anxiety ~~                                    
+    q_passv_bsrvtn       0.181    0.028    6.461    0.000
+
+Variances:
+                   Estimate  Std.Err  z-value  P(>|z|)
+   .q1                0.754    0.068   11.113    0.000
+   .q2                0.705    0.062   11.309    0.000
+   .q3                0.653    0.055   11.803    0.000
+   .q4                0.795    0.072   11.085    0.000
+   .q5                0.404    0.035   11.564    0.000
+   .q6                0.765    0.065   11.817    0.000
+   .q7                0.528    0.043   12.180    0.000
+   .q8                0.741    0.065   11.454    0.000
+   .q9                0.770    0.066   11.592    0.000
+   .q10               0.651    0.059   10.990    0.000
+   .q11               0.468    0.041   11.313    0.000
+   .q12               0.517    0.044   11.857    0.000
+   .q13               0.976    0.079   12.281    0.000
+   .q14               0.661    0.054   12.231    0.000
+   .q15               0.418    0.039   10.733    0.000
+   .q16               0.486    0.044   11.141    0.000
+   .q17               0.347    0.032   10.830    0.000
+   .q18               0.247    0.021   11.702    0.000
+   .q19               0.209    0.021    9.953    0.000
+   .q20               0.379    0.036   10.609    0.000
+   .q21               0.253    0.023   10.905    0.000
+   .q22               0.369    0.034   10.930    0.000
+   .q23               0.240    0.024   10.174    0.000
+    q_evaluation      0.786    0.111    7.111    0.000
+    q_social_anxty    0.650    0.093    6.960    0.000
+    q_passv_bsrvtn    0.156    0.026    5.925    0.000
+

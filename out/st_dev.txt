@@ -1,0 +1,12 @@
+Standard deviations students' groups 
+                      First year  Second year  Third year
+Evaluation             0.712623     0.790879    0.627853
+Social                 0.542665     0.537805    0.533314
+Passive Observation    0.611638     0.524884    0.481080
+
+
+Standard deviations factors 
+              Evaluation    Social  Passive Observation
+First year     0.712623  0.542665             0.611638
+Second year    0.790879  0.537805             0.524884
+Third year     0.627853  0.533314             0.481080
